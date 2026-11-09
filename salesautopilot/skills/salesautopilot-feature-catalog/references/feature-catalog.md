@@ -46,13 +46,13 @@ A „Csomag” sor azt mutatja, melyik csomagban érhető el a funkció; a köt�
 ## AI funkciók
 
 - **MCP – AI asszisztens integráció**
-  - Csomag: ING, EM, AUT, ECO, FULL
+  - Csomag: ING, AUT, ECO, FULL
   - Csatlakoztasd Claude-ot vagy ChatGPT-t közvetlenül a SalesAutopilot fiókodhoz, és természetes nyelven irányítsd a rendszert: kérj kampánystatisztikákat, hozz létre emaileket, kezelj listákat vagy állíts be automatizálásokat anélkül, hogy a felületen kattintgatnál. Az MCP-integráció 80 eszközt kínál 8 funkciócsoportban.
 - **AI szegmens adat elemzés**
   - Csomag: ING, EM, AUT, ECO, FULL
   - Elemezd bármely szegmensed adatait közvetlenül a SalesAutopilotból: válaszd ki a mezőket, fogalmazd meg, mit szeretnél vizsgálni, és az AI másodpercek alatt feltárja a legfontosabb összefüggéseket. Használd új kampánystratégiák, tartalmak vagy optimalizálási lehetőségek megtalálásához – adatelemző nélkül.
 - **AI prompt típusú művelet**
-  - Csomag: ING, EM, AUT, ECO, FULL
+  - Csomag: ING, AUT, ECO, FULL
   - A korszak, amikor a személyre szabás csak mezők beszúrását jelentette, véget ért. Az AI művelettel bármely ügyféladatot – urlapválaszokat, érdeklődéseket, értékesítői jegyzeteket – promptként adod át az AI-nak, és az eredményt elmentheted mezőbe, elküldheted emailben, vagy beépítheted automatizmusaidba.
 
 ## Sablonok, Design
