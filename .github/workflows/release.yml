@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - 'salesautopilot/**'
+      - 'data/**'
       - 'scripts/build-zips.sh'
       - '.github/workflows/release.yml'
   workflow_dispatch:

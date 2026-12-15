@@ -43,8 +43,10 @@ salesautopilot/
     references/deliverability-best-practices.md
   skills/salesautopilot-feature-catalog/
     SKILL.md
-    references/feature-catalog.md   — GENERATED, do not edit by hand
-scripts/sync-feature-catalog.mjs  — regenerates feature-catalog.md from the Webflow CMS
+data/feature-catalog.md           — GENERATED, do not edit by hand; outside the plugin folder (the plugin
+                                    directory's text check rejects URLs and install-like words), read by the
+                                    MCP server's get_feature_catalog tool, added to the skill zip by build-zips.sh
+scripts/sync-feature-catalog.mjs  — regenerates data/feature-catalog.md from the Webflow CMS
 scripts/build-zips.sh             — builds the plugin and per-skill zips into dist/
 .github/workflows/
   sync-feature-catalog.yml        — weekly catalog sync, commits to main

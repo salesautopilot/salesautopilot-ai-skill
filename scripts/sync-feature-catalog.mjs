@@ -16,7 +16,7 @@ const COLLECTION_ID = '649ae01e3bd1486afa963954'; // Funkciók
 const SITE_URL = 'https://www.salesautopilot.hu';
 const OUTPUT = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
-  '../salesautopilot/skills/salesautopilot-feature-catalog/references/feature-catalog.md',
+  '../data/feature-catalog.md',
 );
 
 // Column order matches the comparison table on the website.
