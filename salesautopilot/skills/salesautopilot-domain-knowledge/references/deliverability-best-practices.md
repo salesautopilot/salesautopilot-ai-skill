@@ -4,7 +4,7 @@ These are SalesAutopilot's own documented minimum requirements for a legitimatel
 send to reliably reach the inbox instead of spam/promotions. Apply or suggest these whenever
 writing **real, send-ready** letter content through `create_letter`/`update_letter` — not for a
 throwaway draft the user is still iterating on. Full source:
-[Minimális követelmények SalesAutopilotos email küldéshez](https://support.salesautopilot.com/hu/articles/14701371-minimalis-kovetelmenyek-salesautopilotos-email-kuldeshez)
+the SalesAutopilot knowledge base article "Minimális követelmények SalesAutopilotos email küldéshez"
 (Hungarian).
 
 ## 1. Never send to a purchased or long-unused list
@@ -59,7 +59,7 @@ inventing one.
 
 ## 8. Test in a spam checker before sending
 
-SalesAutopilot recommends mail-tester.com. This is a manual, external step the user does themselves
+SalesAutopilot recommends the Mail-Tester spam checker. This is a manual, external step the user does themselves
 (paste a generated test address into the "send test" flow, then check the score) — there's no MCP
 tool for it; just mention it as a recommended step, don't attempt to fake or simulate a score.
 

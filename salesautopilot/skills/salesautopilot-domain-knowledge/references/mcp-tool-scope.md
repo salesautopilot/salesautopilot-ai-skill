@@ -12,7 +12,7 @@ Read-only. `search`/`fetch` exist specifically for ChatGPT's connector-discovery
 
 **No `delete_letter`** — the underlying capability exists in the codebase but is deliberately not exposed via MCP (irreversible). If a user wants a letter gone, tell them to do it in the UI.
 
-`list_tracking_domains` is read-only: it returns the account's verified custom link-tracking domains plus the default domain `track.t.emesz.com`; pass one of the returned `domain` values as `link_tracking_domain` to `create_letter`/`update_letter` when link tracking is enabled.
+`list_tracking_domains` is read-only: it returns the account's verified custom link-tracking domains plus the account's default tracking domain; pass one of the returned `domain` values as `link_tracking_domain` to `create_letter`/`update_letter` when link tracking is enabled.
 
 ## Folders — project folders and letter folders (4)
 `list_folders`, `list_project_folders`, `create_folder`, `update_folder`
@@ -82,7 +82,7 @@ No delete tool for products, categories, tax classes or tax rates. Per-country V
 ## Feature catalog (1)
 `get_feature_catalog`
 
-Read-only, account-independent: the official feature list from salesautopilot.hu with package availability, optionally filtered by `group`, `package` or `query`. It is the always-current source behind the salesautopilot-feature-catalog skill — prefer it over the skill's bundled snapshot. It says what the product offers, not what this MCP server can do; this file remains the reference for that.
+Read-only, account-independent: the official feature list from the SalesAutopilot website with package availability, optionally filtered by `group`, `package` or `query`. It is the always-current source behind the salesautopilot-feature-catalog skill — prefer it over the skill's bundled snapshot. It says what the product offers, not what this MCP server can do; this file remains the reference for that.
 
 ## Feedback (2)
 `request_feedback`, `submit_feedback`

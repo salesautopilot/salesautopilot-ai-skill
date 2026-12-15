@@ -9,7 +9,7 @@ narrower thing: referencing another list's field as a *value* inside an `update`
 
 **Never invent a merge tag.** If a user asks for a personalization tag that isn't below (or you're
 unsure of the exact parameters), say so plainly and point them to the SalesAutopilot knowledge base
-article [Megszemélyesítésre használható mezőkódok](https://support.salesautopilot.com/hu/articles/14701516-megszemelyesitesre-hasznalhato-mezokodok)
+article "Megszemélyesítésre használható mezőkódok"
 (Hungarian) rather than writing a plausible-looking but non-existent tag such as `[FIRSTNAME]` or
 `[UNSUB_LINK]` — those specific ones do not exist in the product.
 
@@ -27,7 +27,7 @@ Default value when the field is empty for a given subscriber: `[field_name/"defa
 `Dear [mssys_firstname/"reader"]!`. Works in letter content, subject, and thank-you page text.
 
 In a link's `href` (to pass a field value to an external URL), the syntax is different —
-triple-slash, no brackets: `<a href="http://example.com?email=///email">`.
+triple-slash, no brackets: `<a href="PAGE_ADDRESS?email=///email">`.
 
 ## Unsubscribe
 
